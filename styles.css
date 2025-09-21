@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+.c-item{
+    height: 480px;
+}
+.c-class{
+    height: 100%;
+    filter:brightness(0.6);
+    object-fit:cover;
+    object-position:center 20%;
+}
+.overview{
+    height:180px;
+    width: 100%;
+}
+.list{
+    list-style: none;
+}
+.link{
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.701);
+}
+.card{
+    height: 180px;
+    object-fit: cover;
+}

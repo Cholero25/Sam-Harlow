@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sam Harlow Page 3</title>
+    <link rel="icon" href="Images/demon.png"type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-warning ">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">SAM HARLOW</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" ></span>
+          </button>
+          <div class="collapse navbar-collapse " id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="#Donate">Donate</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Dropdown
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="index.html#Gadgets">Gadgets</a></li>
+                  <li><a class="dropdown-item" href="second.html#History">History</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="https://discord.gg/YJY9cBr9" target="_blank">Secret Server</a></li>
+                </ul>
+            </ul>
+            <form  class="d-flex" role="search" action="https://www.google.com/search" method="GET"  target="_blank">
+                <input class="form-control me-2"name="q" type="search" placeholder="Search" aria-label="Search">
+                <button class="btn btn-outline-success text-dark" type="submit">Search</button>
+              </form>
+          </div>
+        </div>
+      </nav>
+      <main>
+        <div class="container mt-5 " id="Bestiary">
+            <h2 class="text-center mb-4">LIST OF BEAST</h2>
+            <p class=" fs-4 text-center">Here is a list of beast Sam Harlow may encounter during his aventure</p>
+            <div class="row">
+              <!-- Bestia 1 -->
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="Images/Beast2.png" class="card-img-top" alt="Bestia 1">
+                  <div class="card-body">
+                    <h5 class="card-title">Mossback</h5>
+                    <p class="card-text">
+                        A hulking, moss-covered beast lurking in the deep woods of Appalachia. Mossback is a creature of immense strength and ferocity, known for its powerful claws and gnashing teeth. Its thick, moss-covered hide provides it with camouflage in the dense forests, making it a formidable and elusive predator.
+                    </p>
+                  </div>
+                </div>
+              </div>
+          
+              <!-- Bestia 2 -->
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="Images/Beast1.png" class="card-img-top" alt="Bestia 2">
+                  <div class="card-body">
+                    <h5 class="card-title">Shadow Stalker</h5>
+                    <p class="card-text ">A hulking, bipedal creature of immense strength and ferocity, known to lurk in the darkest corners of the forest. Shadow Stalker is covered in thick, matted fur that blends seamlessly with the shadows, making it nearly impossible to spot in the dense undergrowth</p>
+                  </div>
+                </div>
+              </div>
+          
+              <!-- Bestia 3 -->
+              <div class="col-md-4 mb-4">
+                <div class="card">
+                  <img src="Images/Beast3.png" class="card-img-top" alt="Bestia 3">
+                  <div class="card-body">
+                    <h5 class="card-title">Void Malignus</h5>
+                    <p class="card-text"> A grotesque entity born from the abyssal void between galaxies. Void Malignus is a being of pure cosmic dread, its many eyes gazing into realms beyond human comprehension. Twisted horns and writhing tentacles hint at its immense power and malevolent intent. Its very presence warps the fabric of reality, leaving trails of cosmic decay in its wake. Whispers among mad cultists speak of it as a harbinger of universal annihilation.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+      </main>
+      <div class="container text-center mt-5" id="Donate">
+        <h2>Donate</h2>
+        <p>Each time you tap the button, it's a fictional coin you can donate towards more projects.</p>
+        <p id="contador">0</p> <!-- Aquí se mostrará el número -->
+        <button id="sumar" class="btn btn-primary mt-3">Donate</button> <!-- Botón que sumará -->
+      </div>
+    
+      <!-- JavaScript -->
+      <script>
+        // Inicializamos el contador
+        let contador = 0;
+    
+        // Obtenemos el botón y el párrafo donde mostraremos el contador
+        const boton = document.getElementById("sumar");
+        const contadorDisplay = document.getElementById("contador");
+    
+        // Añadimos el evento de clic al botón
+        boton.addEventListener("click", () => {
+          contador++; // Incrementamos el contador
+          contadorDisplay.textContent = contador; // Actualizamos el contenido del párrafo
+        });
+      </script>
+      
+      <!-- Bootstrap JS (opcional si usas funcionalidades de Bootstrap como modales, pero no necesario en este caso) -->
+      <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+      <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+      <section>
+        <div class="container text-center my-4">
+            <h2 class="fs-1 mx-3 " id="Teaser">TEASER</h2>
+            <video class="w-25 border border-warning" controls>
+              <source src="Video/Teaser.mp4" type="video/mp4">
+              Tu navegador no soporta el video.
+            </video>
+          </div>
+      </section>
+</body>
+<footer class="bg-warning mt-3 ">
+    <h2 class="text-center p-2">Copyright Ryusatoru 2025</h2>
+    <div class="container bg-warning">
+      <div class="row">
+        <div class="col mx-3 text-center"><ul class="list fs-5">
+          <li><i class="bi bi-bug mx-2"></i><a class="link" href="#Bestiary">Bestiary</a></li>
+          <li><i class="bi bi-book-half mx-2"></i><a class="link" href="https://petscop.fandom.com/wiki/Timeline" target="_blank">History</a></li>
+          <li><i class="bi bi-water mx-2"></i><a class="link" href="second.html#Fishes">Fishes</a></li></ul class="list"></div>
+        <div class="col mx-3 text-center"><ul class="list fs-5">
+          <li><i class="bi bi-suitcase2 mx-2"></i><a class="link" href="index.html#Gadgets">Gadgets</a></li>
+          <li><i class="bi bi-signal mx-2"></i><a class="link" href="index.html#FAQ">FAQ</a></li>
+          <li><i class="bi bi-grid-3x3-gap mx-2"></i><a class="link" href="index.html#Icons">Icons</a></li></ul></div>
+        <div class="col mx-3 text-center"><ul class="list fs-5">
+          <li><i class="bi bi-image-fill  mx-2"></i><a class="link" href="index.html#carouselExampleDark">Images</a></li>
+          <li><i class="bi bi-skip-end-btn mx-2"></i><a class="link" href="#Teaser">Teaser</a></li>
+          <li><i class="bi bi-headset mx-2"></i><a class="link btn-"  data-bs-toggle="collapse" data-bs-target="#collapseWidthExample" aria-expanded="false" aria-controls="collapseWidthExample" href="">Contact Us</a></li></ul></div>
+          </div>
+          <div>
+            <div class="collapse collapse-vertical" id="collapseWidthExample">
+              <div>
+                El numero de emergencias siempre va a ser 888 888 8888, tambien puedes contacterme por whatsapp
+              </div>
+            </div>
+          </div>
+  </footer>
+  
